@@ -143,6 +143,16 @@ section .container { padding: 56px 30px 40px; }
 .ppp-card h4 { color: #fff; }
 .ppp-card li { margin-bottom: 6px; }
 .ppp-card .todo { color: var(--muted); }
+.interviews-toggle { margin-top: 10px; padding: 0; border: 0; background: none; color: var(--green); font-weight: 600; }
+.ppp-card .interviews-toggle i { font-size: 22px; vertical-align: middle; transition: transform .35s var(--ease); }
+.interviews-toggle[aria-expanded="true"] i { transform: rotate(180deg); }
+.interviews-toggle:focus:not(:focus-visible) { outline: 0; }
+.interviews-panel { margin-bottom: 24px; padding: 28px; border: 1px solid var(--green); border-radius: 8px; background: var(--panel); color: var(--text); }
+.interviews-panel h5 { margin: 0 0 4px; font-size: 18px; font-weight: 700; color: #fff; }
+.interviews-panel small { display: block; font-size: 14px; color: var(--muted); }
+.interviews-panel p { margin: 12px 0 0; }
+.interviews-panel .interviews-label { font-weight: 600; color: #fff; }
+.interviews-panel ul { margin: 10px 0 0; padding-left: 18px; }
 .skill-badge { color: #01140a; font-weight: 600; transition: transform .25s var(--ease); }
 .skill-badge.soft { color: #fff; }
 .skill-badge:hover { transform: translateY(-3px); }
@@ -176,6 +186,9 @@ a.is-missing::after { content: " (coming soon)"; font-size: 13px; }
 .card-emoji { font-size: 38px; }
 .card-top { display: flex; align-items: center; justify-content: space-between; }
 .logo-slot { width: 130px; height: 56px; border-radius: 8px; display: flex; align-items: center; justify-content: center; }
+/* Logo that already has its own background: fills the slot */
+.logo-photo.has-logo { height: 63px; padding: 0; overflow: hidden; }
+.logo-photo .logo { width: 100%; height: 100%; object-fit: cover; }
 .logo-slot:not(.has-logo) { border: 1px dashed var(--muted); color: var(--muted); font-size: 13px; }
 .mini-logo.has-logo { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 28px; padding: 3px; margin-right: 8px; border-radius: 5px; vertical-align: middle; }
 

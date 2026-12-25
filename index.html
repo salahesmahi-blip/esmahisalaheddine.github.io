@@ -235,12 +235,16 @@
         <div class="row">
           <div class="ppp-card-col col-md-6 col-lg-4 mb-4">
             <div class="ppp-card">
-              <span class="emoji card-emoji" aria-hidden="true">🧭</span>
+              <div class="card-top">
+                <span class="emoji card-emoji" aria-hidden="true">🧭</span>
+                <!-- Target lab logo: assets/img/logos/irit.png -->
+                <span class="logo-slot"><img class="logo" src="assets/img/logos/irit.png" alt="IRIT (CNRS) logo" onload="this.parentNode.classList.add('has-logo')" onerror="this.remove()"><span class="logo-label">IRIT (CNRS)</span></span>
+              </div>
               <h4>My Career Project</h4>
               <ul>
                 <li>Target role: Research engineer in a lab</li>
                 <li>Fields: image, multimedia and robotics</li>
-                <li class="todo">TODO: target companies</li>
+                <li>Target lab: IRIT (CNRS), Toulouse</li>
               </ul>
             </div>
           </div>
@@ -262,11 +266,66 @@
             <div class="ppp-card">
               <span class="emoji card-emoji" aria-hidden="true">💬</span>
               <h4>Mentor Interviews</h4>
+              <p class="mb-2">I talked with three professionals about what an engineer's job is really like.</p>
               <ul>
-                <li><span class="mini-logo"><img class="logo" src="assets/img/logos/interview-1.png" alt="Interview 1 company logo" onload="this.parentNode.classList.add('has-logo')" onerror="this.remove()"></span><a href="docs/interview-1.pdf" target="_blank">Interview 1</a></li>
-                <li><span class="mini-logo"><img class="logo" src="assets/img/logos/interview-2.png" alt="Interview 2 company logo" onload="this.parentNode.classList.add('has-logo')" onerror="this.remove()"></span><a href="docs/interview-2.pdf" target="_blank">Interview 2</a></li>
-                <li><span class="mini-logo"><img class="logo" src="assets/img/logos/interview-3.png" alt="Interview 3 company logo" onload="this.parentNode.classList.add('has-logo')" onerror="this.remove()"></span><a href="docs/interview-3.pdf" target="_blank">Interview 3</a></li>
+                <li>Jérôme Audouy</li>
+                <li>Ismail Labbi</li>
+                <li>Hussam Es-smahi</li>
               </ul>
+              <button type="button" class="interviews-toggle collapsed" data-toggle="collapse" data-target="#interviews" aria-expanded="false" aria-controls="interviews">
+                Read the interviews <i class="bx bx-chevron-down" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Opens under the cards with the "Read the interviews" button -->
+          <div class="col-12">
+            <div id="interviews" class="collapse">
+              <div class="interviews-panel">
+                <div class="row">
+                  <article class="col-lg-4 mb-4">
+                    <span class="mini-logo"><img class="logo" src="assets/img/logos/interview-1.png" alt="Company logo of Jérôme Audouy" onload="this.parentNode.classList.add('has-logo')" onerror="this.remove()"></span>
+                    <h5><a href="https://www.linkedin.com/in/j%C3%A9r%C3%B4me-audouy-17494088/" target="_blank" rel="noopener">Jérôme Audouy</a></h5>
+                    <small>Technical Officer / Technical Leader at NEO-SOFT Groupe</small>
+                    <small>December 2026, AI in Healthcare Hackathon</small>
+                    <p>I talked with Jérôme during the AI in Healthcare hackathon. In the middle of a 48-hour challenge, we discussed what an engineer's job is like.</p>
+                    <p class="interviews-label">What I remember</p>
+                    <ul>
+                      <li>Computer science basics matter more than knowing many tools.</li>
+                      <li>Think about the problem before you start coding.</li>
+                      <li>Mistakes and feedback are part of learning.</li>
+                    </ul>
+                  </article>
+                  <article class="col-lg-4 mb-4">
+                    <span class="mini-logo"><img class="logo" src="assets/img/logos/interview-2.png" alt="Company logo of Ismail Labbi" onload="this.parentNode.classList.add('has-logo')" onerror="this.remove()"></span>
+                    <h5><a href="https://www.linkedin.com/in/ismail-labbi-201227187/" target="_blank" rel="noopener">Ismail Labbi</a></h5>
+                    <small>Senior Full-Stack Developer, Angular / Java</small>
+                    <small>Early September 2026</small>
+                    <p>Ismail builds full-stack applications with Angular and Java. Our conversation was about the engineering profession.</p>
+                    <p class="interviews-label">What I remember</p>
+                    <ul>
+                      <li>Teamwork and good communication are essential.</li>
+                      <li>Stay organised, and learn to handle stress and deadlines.</li>
+                      <li>Go beyond your courses with personal projects.</li>
+                    </ul>
+                  </article>
+                  <article class="col-lg-4 mb-4">
+                    <span class="mini-logo"><img class="logo" src="assets/img/logos/interview-3.png" alt="Company logo of Hussam Es-smahi" onload="this.parentNode.classList.add('has-logo')" onerror="this.remove()"></span>
+                    <h5><a href="https://www.linkedin.com/in/hussam-es-smahi-9958611b5/" target="_blank" rel="noopener">Hussam Es-smahi</a></h5>
+                    <small>Python Developer, full-stack and automated testing</small>
+                    <small>October 2026</small>
+                    <p>Hussam works with Python, on full-stack development and automated tests. We talked about the engineer's job.</p>
+                    <p class="interviews-label">What I remember</p>
+                    <ul>
+                      <li>Technologies keep changing, so you have to adapt.</li>
+                      <li>Problem solving is a large part of the job.</li>
+                      <li>You often have to balance quality, time and budget.</li>
+                    </ul>
+                  </article>
+                </div>
+                <h5>What I take away from these conversations</h5>
+                <p class="mt-2 mb-0">I understood that being a good engineer is not only about mastering programming languages. It is also about analysing and solving problems. I also want to stay curious, make an effort to fit into a team and build my network. This encourages me to work on more hands-on projects to prepare for my career.</p>
+              </div>
             </div>
           </div>
 
@@ -275,11 +334,14 @@
               <div class="card-top">
                 <span class="emoji card-emoji" aria-hidden="true">💼</span>
                 <!-- Company logo: assets/img/logos/entreprise-stage.png -->
-                <span class="logo-slot"><img class="logo" src="assets/img/logos/entreprise-stage.png" alt="Internship company logo" onload="this.parentNode.classList.add('has-logo')" onerror="this.remove()"><span class="logo-label">Company logo</span></span>
+                <span class="logo-slot logo-photo"><img class="logo" src="assets/img/logos/entreprise-stage.png" alt="Rimportel logo" onload="this.parentNode.classList.add('has-logo')" onerror="this.remove()"><span class="logo-label">Company logo</span></span>
               </div>
               <h4>Internship</h4>
+              <p class="mb-2">Introductory IT internship at Rimportel SARL, a logistics company in Morocco. Summer 2026, 6 weeks.</p>
               <ul>
-                <li class="todo">TODO: company, dates, missions</li>
+                <li>Discovered the company's IT environment and digital processes</li>
+                <li>Helped update its showcase website (HTML/CSS, CMS tools)</li>
+                <li>Joined a technical team and took part in task tracking</li>
                 <li><a href="docs/rapport-stage.pdf" target="_blank">Internship report</a></li>
               </ul>
             </div>
