@@ -97,7 +97,7 @@ body::before {
 #main { position: relative; }
 #header.header-top ~ #main { padding-top: var(--bar); min-height: calc(100vh - 110px); }
 
-section { display: none; position: relative; top: 0; bottom: auto; opacity: 1; }
+section { display: none; position: relative; top: 0; bottom: auto; opacity: 1; scroll-margin-top: var(--bar); }
 section.section-show { display: block; top: 0; }
 section .container { padding: 56px 30px 40px; }
 
