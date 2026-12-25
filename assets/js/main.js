@@ -7,6 +7,24 @@
 !(function($) {
   "use strict";
 
+  // Open a tab, with a smooth transition when the browser supports it
+  function showSection(hash) {
+    var update = function() {
+      $('#header').addClass('header-top');
+      $("section").removeClass('section-show');
+      $(hash).addClass('section-show');
+      window.scrollTo(0, 0);
+    };
+    var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    if (document.startViewTransition && !reduced) {
+      // Fast clicks cancel the previous transition: this is not an error
+      document.startViewTransition(update).ready.catch(function() {});
+    } else {
+      update();
+    }
+  }
+
   // Nav Menu
   $(document).on('click', '.nav-menu a, .mobile-nav a', function(e) {
     if (location.pathname.replace(/^\//, '') == this.pathname.replace(/^\//, '') && location.hostname == this.hostname) {
@@ -26,16 +44,7 @@
           return;
         }
 
-        if (!$('#header').hasClass('header-top')) {
-          $('#header').addClass('header-top');
-          setTimeout(function() {
-            $("section").removeClass('section-show');
-            $(hash).addClass('section-show');
-          }, 350);
-        } else {
-          $("section").removeClass('section-show');
-          $(hash).addClass('section-show');
-        }
+        showSection(hash);
 
         if ($('body').hasClass('mobile-nav-active')) {
           $('body').removeClass('mobile-nav-active');
@@ -56,10 +65,7 @@
       $('#header').addClass('header-top');
       $('.nav-menu .active, .mobile-nav .active').removeClass('active');
       $('.nav-menu, .mobile-nav').find('a[href="' + initial_nav + '"]').parent('li').addClass('active');
-      setTimeout(function() {
-        $("section").removeClass('section-show');
-        $(initial_nav).addClass('section-show');
-      }, 350);
+      $(initial_nav).addClass('section-show');
     }
   }
 

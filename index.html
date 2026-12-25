@@ -7,28 +7,36 @@
   <meta name="description" content="ePortfolio of Esmahi Salah Eddine, engineering student at ENSEEIHT (Digital Sciences).">
 
   <link href="assets/img/favicon.png" rel="icon">
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
 
   <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700|Raleway:300,400,500,600,700|Poppins:300,400,500,600,700" rel="stylesheet">
 
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
   <link href="assets/vendor/icofont/icofont.min.css" rel="stylesheet">
   <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
   <link href="assets/vendor/owl.carousel/assets/owl.carousel.min.css" rel="stylesheet">
   <link href="assets/vendor/venobox/venobox.css" rel="stylesheet">
 
   <link href="assets/css/style.css" rel="stylesheet">
   <link href="assets/css/ppp.css" rel="stylesheet">
+  <link href="assets/css/interface.css" rel="stylesheet">
 </head>
 
 <body>
 
   <!-- ======= Header ======= -->
-  <header id="header" class="d-flex flex-column justify-content-center">
+  <header id="header" class="d-flex flex-column">
     <div class="container">
-      <h1><a href="index.html">Esmahi Salah Eddine</a></h1>
-      <h2 style="color:#fff"><span class="typing" style="color:#12D640"></span></h2>
+      <div class="hero">
+        <!-- Photo: put your file here -> assets/img/photo.jpg (initials are shown until it exists) -->
+        <div class="hero-photo">
+          <span class="hero-initials" aria-hidden="true">SE</span>
+          <img src="assets/img/photo.jpg" alt="Portrait of Esmahi Salah Eddine" onerror="this.remove()">
+        </div>
+        <div class="hero-text">
+          <h1><a href="index.html">Esmahi Salah Eddine</a></h1>
+          <h2 style="color:#fff"><span class="typing" style="color:#12D640"></span>&nbsp;</h2>
+        </div>
+      </div>
 
       <nav class="nav-menu d-none d-lg-block">
         <ul>
@@ -50,71 +58,173 @@
     </div>
   </header>
 
+  <!-- Logos: put PNG files in assets/img/logos/ with the names used below.
+       While a logo is missing, the emoji is shown instead. -->
   <main id="main">
 
     <section id="welcome" class="about">
-      <div class="about-me container" data-aos="fade-up">
-        <div class="section-title"><h2>Welcome</h2></div>
-        <p style="text-align: center;">
-          My name is ESMAHI Salah Eddine. I am currently a student at ENSEEIHT in Toulouse, where I am specializing in Digital Sciences. This program allows me to develop advanced technical skills while working on concrete team projects and learning to innovate in a demanding environment. I have had the opportunity to take part in several projects and activities within the school, which has enabled me to deepen my knowledge and strengthen my initiative. I am motivated to apply these skills to new challenges, particularly in the field of artificial intelligence. The goal of this e-portfolio is to share my experiences, skills, and achievements in engineering, while providing an overview of my interests, activities, and professional aspirations. It is an interactive tool that reflects my growth, my motivation to learn, and my desire to contribute positively to society and to my future professional field.
-        </p>
+      <div class="about-me container">
+        <div class="section-title"><h2><span class="emoji title-emoji" aria-hidden="true">👋</span>Welcome</h2></div>
+        <div class="section-split">
+          <p class="section-text">
+            My name is ESMAHI Salah Eddine. I am currently a student at ENSEEIHT in Toulouse, where I am specializing in Digital Sciences. This program allows me to develop advanced technical skills while working on concrete team projects and learning to innovate in a demanding environment. I have had the opportunity to take part in several projects and activities within the school, which has enabled me to deepen my knowledge and strengthen my initiative. I am motivated to apply these skills to new challenges, particularly in the field of artificial intelligence. The goal of this e-portfolio is to share my experiences, skills, and achievements in engineering, while providing an overview of my interests, activities, and professional aspirations. It is an interactive tool that reflects my growth, my motivation to learn, and my desire to contribute positively to society and to my future professional field.
+          </p>
+          <ul class="topics">
+            <li class="topic">
+              <span class="topic-icon"><span class="emoji" aria-hidden="true">🎓</span><img class="logo" src="assets/img/logos/enseeiht.png" alt="ENSEEIHT logo" onload="this.parentNode.classList.add('has-logo')" onerror="this.remove()"></span>
+              <span class="topic-text"><strong>ENSEEIHT</strong><small>Toulouse</small></span>
+            </li>
+            <li class="topic">
+              <span class="topic-icon"><span class="emoji" aria-hidden="true">💻</span></span>
+              <span class="topic-text"><strong>Digital Sciences</strong><small>My specialization</small></span>
+            </li>
+            <li class="topic">
+              <span class="topic-icon"><span class="emoji" aria-hidden="true">🤖</span></span>
+              <span class="topic-text"><strong>Artificial Intelligence</strong><small>The field I aim for</small></span>
+            </li>
+          </ul>
+        </div>
       </div>
     </section>
 
     <section id="engineering" class="services section-bg">
-      <div class="container" data-aos="fade-up">
-        <div class="section-title"><h2>Engineering Course</h2></div>
-        <p style="text-align: center;">
-          During my preparatory classes, I took part in a project focused on modeling and analyzing a porous material for converting ambient humidity into electrical energy. This project enabled me to put theoretical concepts from my courses into practice, particularly fluid mechanics and materials physics, and to develop skills in numerical simulation and data visualization. Working on this project taught me how to structure a complete scientific approach: defining the problem, formulating a model, validating it through numerical tests, and interpreting the results. This experience strengthened my ability to solve complex problems and to collaborate effectively within a multidisciplinary team.
-        </p>
+      <div class="container">
+        <div class="section-title"><h2><span class="emoji title-emoji" aria-hidden="true">⚙️</span>Engineering Course</h2></div>
+        <div class="section-split">
+          <p class="section-text">
+            During my preparatory classes, I took part in a project focused on modeling and analyzing a porous material for converting ambient humidity into electrical energy. This project enabled me to put theoretical concepts from my courses into practice, particularly fluid mechanics and materials physics, and to develop skills in numerical simulation and data visualization. Working on this project taught me how to structure a complete scientific approach: defining the problem, formulating a model, validating it through numerical tests, and interpreting the results. This experience strengthened my ability to solve complex problems and to collaborate effectively within a multidisciplinary team.
+          </p>
+          <ul class="topics">
+            <li class="topic">
+              <span class="topic-icon"><span class="emoji" aria-hidden="true">🏫</span><img class="logo" src="assets/img/logos/prepa.png" alt="Preparatory classes logo" onload="this.parentNode.classList.add('has-logo')" onerror="this.remove()"></span>
+              <span class="topic-text"><strong>Preparatory classes</strong><small>Where the project took place</small></span>
+            </li>
+            <li class="topic">
+              <span class="topic-icon"><span class="emoji" aria-hidden="true">💧</span></span>
+              <span class="topic-text"><strong>Ambient humidity</strong><small>The resource we studied</small></span>
+            </li>
+            <li class="topic">
+              <span class="topic-icon"><span class="emoji" aria-hidden="true">⚡</span></span>
+              <span class="topic-text"><strong>Electrical energy</strong><small>The goal of the conversion</small></span>
+            </li>
+            <li class="topic">
+              <span class="topic-icon"><span class="emoji" aria-hidden="true">📊</span></span>
+              <span class="topic-text"><strong>Simulation &amp; data</strong><small>Numerical tests and visualization</small></span>
+            </li>
+          </ul>
+        </div>
       </div>
     </section>
 
     <section id="mobility" class="services">
-      <div class="container" data-aos="fade-up">
-        <div class="section-title"><h2>International Mobility</h2></div>
-        <p style="text-align: center;">
-          I am aiming for an international mobility experience at Imperial College London or Georgia Tech, institutions renowned for excellence in engineering and scientific innovation. This opportunity would allow me to deepen my technical skills, discover new working methods, and immerse myself in a stimulating international environment, thereby strengthening my ability to tackle global technological challenges.
-        </p>
+      <div class="container">
+        <div class="section-title"><h2><span class="emoji title-emoji" aria-hidden="true">✈️</span>International Mobility</h2></div>
+        <div class="section-split">
+          <p class="section-text">
+            I am aiming for an international mobility experience at Imperial College London or Georgia Tech, institutions renowned for excellence in engineering and scientific innovation. This opportunity would allow me to deepen my technical skills, discover new working methods, and immerse myself in a stimulating international environment, thereby strengthening my ability to tackle global technological challenges.
+          </p>
+          <ul class="topics">
+            <li class="topic">
+              <span class="topic-icon"><span class="emoji" aria-hidden="true">🏛️</span><img class="logo" src="assets/img/logos/imperial-college.png" alt="Imperial College London logo" onload="this.parentNode.classList.add('has-logo')" onerror="this.remove()"></span>
+              <span class="topic-text"><strong>Imperial College London</strong><small>United Kingdom</small></span>
+            </li>
+            <li class="topic">
+              <span class="topic-icon"><span class="emoji" aria-hidden="true">🐝</span><img class="logo" src="assets/img/logos/georgia-tech.png" alt="Georgia Tech logo" onload="this.parentNode.classList.add('has-logo')" onerror="this.remove()"></span>
+              <span class="topic-text"><strong>Georgia Tech</strong><small>United States</small></span>
+            </li>
+          </ul>
+        </div>
       </div>
     </section>
 
     <section id="civic" class="services section-bg">
-      <div class="container" data-aos="fade-up">
-        <div class="section-title"><h2>Civic Engagement</h2></div>
-        <p style="text-align: center;">
-          I have engaged in initiatives with social and environmental impact, notably by taking part in the play "Trial of King Kong", which made me more aware of the legal and ethical challenges related to environmental protection, as well as the Climate Fresk, a workshop that helped me better understand the mechanisms of climate change and the importance of collective action. These experiences have motivated me to get more involved: I plan to volunteer with environmental and civic organizations in order to actively contribute to raising awareness and implementing concrete projects for society and the planet.
-        </p>
+      <div class="container">
+        <div class="section-title"><h2><span class="emoji title-emoji" aria-hidden="true">🌱</span>Civic Engagement</h2></div>
+        <div class="section-split">
+          <p class="section-text">
+            I have engaged in initiatives with social and environmental impact, notably by taking part in the play "Trial of King Kong", which made me more aware of the legal and ethical challenges related to environmental protection, as well as the Climate Fresk, a workshop that helped me better understand the mechanisms of climate change and the importance of collective action. These experiences have motivated me to get more involved: I plan to volunteer with environmental and civic organizations in order to actively contribute to raising awareness and implementing concrete projects for society and the planet.
+          </p>
+          <ul class="topics">
+            <li class="topic">
+              <span class="topic-icon"><span class="emoji" aria-hidden="true">🦍</span><img class="logo" src="assets/img/logos/king-kong.png" alt="Trial of King Kong logo" onload="this.parentNode.classList.add('has-logo')" onerror="this.remove()"></span>
+              <span class="topic-text"><strong>Trial of King Kong</strong><small>Play on environmental law and ethics</small></span>
+            </li>
+            <li class="topic">
+              <span class="topic-icon"><span class="emoji" aria-hidden="true">🌍</span><img class="logo" src="assets/img/logos/climate-fresk.png" alt="Climate Fresk logo" onload="this.parentNode.classList.add('has-logo')" onerror="this.remove()"></span>
+              <span class="topic-text"><strong>Climate Fresk</strong><small>Workshop on climate change</small></span>
+            </li>
+            <li class="topic">
+              <span class="topic-icon"><span class="emoji" aria-hidden="true">🤝</span></span>
+              <span class="topic-text"><strong>Volunteering</strong><small>My next step</small></span>
+            </li>
+          </ul>
+        </div>
       </div>
     </section>
 
     <section id="sports" class="services">
-      <div class="container" data-aos="fade-up">
-        <div class="section-title"><h2>Sports &amp; Other Activities</h2></div>
-        <p style="text-align: center;">
-          I am passionate about volleyball and basketball, sports that I practice regularly and that have helped me develop teamwork, discipline, and perseverance. Recently, I have discovered an interest in table tennis, which I have started practicing more and would like to gradually incorporate into my regular activities. These sporting experiences provide me with a balance of rigor, focus, and enjoyment, while strengthening my ability to collaborate and take on challenges.
-        </p>
+      <div class="container">
+        <div class="section-title"><h2><span class="emoji title-emoji" aria-hidden="true">🏆</span>Sports &amp; Other Activities</h2></div>
+        <div class="section-split">
+          <p class="section-text">
+            I am passionate about volleyball and basketball, sports that I practice regularly and that have helped me develop teamwork, discipline, and perseverance. Recently, I have discovered an interest in table tennis, which I have started practicing more and would like to gradually incorporate into my regular activities. These sporting experiences provide me with a balance of rigor, focus, and enjoyment, while strengthening my ability to collaborate and take on challenges.
+          </p>
+          <ul class="topics">
+            <li class="topic">
+              <span class="topic-icon"><span class="emoji" aria-hidden="true">🏐</span><img class="logo" src="assets/img/logos/volleyball.png" alt="Volleyball logo" onload="this.parentNode.classList.add('has-logo')" onerror="this.remove()"></span>
+              <span class="topic-text"><strong>Volleyball</strong><small>Regular practice</small></span>
+            </li>
+            <li class="topic">
+              <span class="topic-icon"><span class="emoji" aria-hidden="true">🏀</span><img class="logo" src="assets/img/logos/basketball.png" alt="Basketball logo" onload="this.parentNode.classList.add('has-logo')" onerror="this.remove()"></span>
+              <span class="topic-text"><strong>Basketball</strong><small>Regular practice</small></span>
+            </li>
+            <li class="topic">
+              <span class="topic-icon"><span class="emoji" aria-hidden="true">🏓</span><img class="logo" src="assets/img/logos/table-tennis.png" alt="Table tennis logo" onload="this.parentNode.classList.add('has-logo')" onerror="this.remove()"></span>
+              <span class="topic-text"><strong>Table tennis</strong><small>Recent discovery</small></span>
+            </li>
+          </ul>
+        </div>
       </div>
     </section>
 
     <section id="career" class="services section-bg">
-      <div class="container" data-aos="fade-up">
-        <div class="section-title"><h2>Career Development</h2></div>
-        <p style="text-align: center;">
-          What interests me in the future is leading high-impact software projects that solve concrete problems for businesses and users. I am particularly drawn to environments that combine software development, data, and the cloud to deliver reliable, scalable solutions with a product-oriented approach. This path motivates me because it engages both technical rigor and human qualities such as listening, collaboration, and knowledge sharing; it also offers opportunities to grow toward managing multidisciplinary teams and technological entrepreneurship. In the short term, I want to deepen my expertise in backend architecture and applied AI; in the medium term, I aim for roles as a lead engineer and then a project manager, with an international focus through mobility programs in London or the United States.
-        </p>
-        <div class="text-center mt-4">
-          <a href="https://drive.google.com/file/d/1xX7qjQ-caQBbR28uKSFQyEHWrTif9UY9/view?usp=drive_link" target="_blank" class="btn btn-success m-2"><i class="bx bx-play-circle"></i> Watch my Elevator Pitch</a>
-          <a href="docs/cv-anglais.pdf" target="_blank" class="btn btn-outline-light m-2"><i class="bx bx-file"></i> Download CV – English</a>
-          <a href="docs/cv-francais.pdf" target="_blank" class="btn btn-outline-light m-2"><i class="bx bx-file"></i> Télécharger CV – Français</a>
+      <div class="container">
+        <div class="section-title"><h2><span class="emoji title-emoji" aria-hidden="true">🚀</span>Career Development</h2></div>
+        <div class="section-split">
+          <p class="section-text">
+            What interests me in the future is leading high-impact software projects that solve concrete problems for businesses and users. I am particularly drawn to environments that combine software development, data, and the cloud to deliver reliable, scalable solutions with a product-oriented approach. This path motivates me because it engages both technical rigor and human qualities such as listening, collaboration, and knowledge sharing; it also offers opportunities to grow toward managing multidisciplinary teams and technological entrepreneurship. In the short term, I want to deepen my expertise in backend architecture and applied AI; in the medium term, I aim for roles as a lead engineer and then a project manager, with an international focus through mobility programs in London or the United States.
+          </p>
+          <ul class="topics">
+            <li class="topic">
+              <span class="topic-icon"><span class="emoji" aria-hidden="true">🛠️</span></span>
+              <span class="topic-text"><strong>Backend &amp; applied AI</strong><small>Short term</small></span>
+            </li>
+            <li class="topic">
+              <span class="topic-icon"><span class="emoji" aria-hidden="true">👨‍💻</span></span>
+              <span class="topic-text"><strong>Lead engineer</strong><small>Medium term</small></span>
+            </li>
+            <li class="topic">
+              <span class="topic-icon"><span class="emoji" aria-hidden="true">📋</span></span>
+              <span class="topic-text"><strong>Project manager</strong><small>The step after</small></span>
+            </li>
+            <li class="topic">
+              <span class="topic-icon"><span class="emoji" aria-hidden="true">🌐</span></span>
+              <span class="topic-text"><strong>London or the United States</strong><small>International focus</small></span>
+            </li>
+          </ul>
+        </div>
+        <div class="section-actions">
+          <a href="https://drive.google.com/file/d/1xX7qjQ-caQBbR28uKSFQyEHWrTif9UY9/view?usp=drive_link" target="_blank" class="btn btn-success"><i class="bx bx-play-circle"></i> Watch my Elevator Pitch</a>
+          <a href="docs/cv-anglais.pdf" target="_blank" class="btn btn-outline-light"><i class="bx bx-file"></i> Download CV – English</a>
+          <a href="docs/cv-francais.pdf" target="_blank" class="btn btn-outline-light"><i class="bx bx-file"></i> Télécharger CV – Français</a>
         </div>
       </div>
     </section>
 
     <!-- ======= PPP Career Project Section ======= -->
     <section id="ppp" class="services">
-      <div class="container" data-aos="fade-up">
-        <div class="section-title"><h2>PPP Career Project</h2></div>
+      <div class="container">
+        <div class="section-title"><h2><span class="emoji title-emoji" aria-hidden="true">🎯</span>PPP Career Project</h2></div>
 
         <!-- TODO: phrase issue du canvas Design Thinking -->
         <p class="ppp-statement">
@@ -122,9 +232,9 @@
         </p>
 
         <div class="row">
-          <div class="col-md-6 col-lg-4 mb-4">
+          <div class="ppp-card-col col-md-6 col-lg-4 mb-4">
             <div class="ppp-card">
-              <i class="bx bx-target-lock"></i>
+              <span class="emoji card-emoji" aria-hidden="true">🧭</span>
               <h4>My Career Project</h4>
               <ul>
                 <li>Target role: Lead engineer – backend &amp; applied AI</li>
@@ -134,65 +244,71 @@
             </div>
           </div>
 
-          <div class="col-md-6 col-lg-4 mb-4">
+          <div class="ppp-card-col col-md-6 col-lg-4 mb-4">
             <div class="ppp-card">
-              <i class="bx bx-file"></i>
+              <span class="emoji card-emoji" aria-hidden="true">📄</span>
               <h4>CV &amp; Cover Letters</h4>
               <ul>
                 <li><a href="docs/cv-anglais.pdf" target="_blank">CV – English</a></li>
                 <li><a href="docs/cv-francais.pdf" target="_blank">CV – Français</a></li>
-                <li><a href="docs/lettre-motivation.pdf" target="_blank">Cover letter</a> <span class="todo">(à ajouter)</span></li>
+                <li><a href="docs/lettre-anglais.pdf" target="_blank">Cover letter – English</a></li>
+                <li><a href="docs/lettre-francais.pdf" target="_blank">Cover letter – Français</a></li>
               </ul>
             </div>
           </div>
 
-          <div class="col-md-6 col-lg-4 mb-4">
+          <div class="ppp-card-col col-md-6 col-lg-4 mb-4">
             <div class="ppp-card">
-              <i class="bx bx-conversation"></i>
+              <span class="emoji card-emoji" aria-hidden="true">💬</span>
               <h4>Mentor Interviews</h4>
               <ul>
-                <li class="todo">TODO: interview 1 (MyJobGlasses / AIN7 / N7 afterwork)</li>
-                <li class="todo">TODO: interview 2</li>
+                <li><span class="mini-logo"><img class="logo" src="assets/img/logos/interview-1.png" alt="Interview 1 company logo" onload="this.parentNode.classList.add('has-logo')" onerror="this.remove()"></span><a href="docs/interview-1.pdf" target="_blank">Interview 1</a></li>
+                <li><span class="mini-logo"><img class="logo" src="assets/img/logos/interview-2.png" alt="Interview 2 company logo" onload="this.parentNode.classList.add('has-logo')" onerror="this.remove()"></span><a href="docs/interview-2.pdf" target="_blank">Interview 2</a></li>
+                <li><span class="mini-logo"><img class="logo" src="assets/img/logos/interview-3.png" alt="Interview 3 company logo" onload="this.parentNode.classList.add('has-logo')" onerror="this.remove()"></span><a href="docs/interview-3.pdf" target="_blank">Interview 3</a></li>
               </ul>
             </div>
           </div>
 
-          <div class="col-md-6 col-lg-4 mb-4">
+          <div class="ppp-card-col col-md-6 col-lg-4 mb-4">
             <div class="ppp-card">
-              <i class="bx bx-briefcase"></i>
+              <div class="card-top">
+                <span class="emoji card-emoji" aria-hidden="true">💼</span>
+                <!-- Company logo: assets/img/logos/entreprise-stage.png -->
+                <span class="logo-slot"><img class="logo" src="assets/img/logos/entreprise-stage.png" alt="Internship company logo" onload="this.parentNode.classList.add('has-logo')" onerror="this.remove()"><span class="logo-label">Company logo</span></span>
+              </div>
               <h4>Internship</h4>
               <ul>
                 <li class="todo">TODO: company, dates, missions</li>
-                <li><a href="docs/rapport-stage.pdf" target="_blank">Internship report</a> <span class="todo">(à ajouter)</span></li>
+                <li><a href="docs/rapport-stage.pdf" target="_blank">Internship report</a></li>
               </ul>
             </div>
           </div>
 
-          <div class="col-md-6 col-lg-4 mb-4">
+          <div class="ppp-card-col col-md-6 col-lg-4 mb-4">
             <div class="ppp-card">
-              <i class="bx bx-brain"></i>
+              <span class="emoji card-emoji" aria-hidden="true">🧠</span>
               <h4>Self-Knowledge</h4>
               <ul>
-                <li class="todo">MBTI: TODO</li>
-                <li class="todo">DISC: TODO</li>
-                <li class="todo">IKIGAI: TODO</li>
+                <li><a href="docs/mbti.pdf" target="_blank">MBTI</a></li>
+                <li><a href="docs/disc.pdf" target="_blank">DISC</a></li>
+                <li><a href="docs/ikigai.pdf" target="_blank">IKIGAI</a></li>
               </ul>
             </div>
           </div>
 
-          <div class="col-md-6 col-lg-4 mb-4">
+          <div class="ppp-card-col col-md-6 col-lg-4 mb-4">
             <div class="ppp-card">
-              <i class="bx bx-slideshow"></i>
+              <span class="emoji card-emoji" aria-hidden="true">🎤</span>
               <h4>Jury Presentation</h4>
               <ul>
-                <li><a href="docs/presentation-ppp.pdf" target="_blank">Slides (6–8)</a> <span class="todo">(à ajouter)</span></li>
+                <li><a href="docs/presentation-ppp.pdf" target="_blank">Slides (6–8)</a></li>
                 <li class="todo">TODO: certifications, projects</li>
               </ul>
             </div>
           </div>
         </div>
 
-        <div class="text-center mt-3">
+        <div class="ppp-skills text-center mt-3">
           <h4 style="font-weight:700">Skills</h4>
           <span class="skill-badge">Java</span><span class="skill-badge">C</span><span class="skill-badge">Python</span>
           <span class="skill-badge">OCaml</span><span class="skill-badge">Julia</span><span class="skill-badge">MATLAB</span>
@@ -222,9 +338,9 @@
   <script src="assets/vendor/owl.carousel/owl.carousel.min.js"></script>
   <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
   <script src="assets/vendor/venobox/venobox.min.js"></script>
-  <script src="assets/vendor/aos/aos.js"></script>
   <script src="assets/vendor/typed.js/typed.min.js"></script>
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/interface.js"></script>
 
   <script>
     new Typed('.typing', {
